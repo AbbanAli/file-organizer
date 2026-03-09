@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 import os
 import shutil
 import json
@@ -432,4 +431,5 @@ GitHub: github.com/AbbanAli
 
 
 if __name__ == "__main__":
+
     main()
